@@ -165,7 +165,7 @@
     "image": "content/photos/projects/PO-Espoo.png",
     "color": "#5E719A",
     "table": {
-      "topic": "A collaboration strategy for the Espoo Cultural Centre to strengthen cross-organizational innovation",
+      "topic": "A collaboration strategy for the Espoo Cultural Centre to strengthen governance and cross-organizational innovation",
       "output": "Kultsa Co-Lab Program, including a concept handbook and framework, a strategic roadmap, a set of guiding principles, the Co-Lab canvas tool, and evaluation metrics",
       "keywords": "Organizational Strategy, Governance, Public Sector Innovation, Cultural Transformation, Employee Experience",
       "team": "Sushmita Charlu, Elli Mattila, Julia Steinebach",
@@ -175,6 +175,45 @@
     },
     "intro": "Designing collaborative practices for a cultural center that can better connect institutional strategy with community participation.",
     "body": [
+      {
+        "heading": "Research Problem",
+        "text": "The Espoo Cultural Centre consists of diverse organizations that together form the Cultural Centre community, namely the Tapiola Library, the Tapiola Orchestra (Sinfonietta), the Espoo Music Institute (EMO), the Espoo Theatre, the Cultural Centre’s own production unit and their supporting staff.\nDespite this shared purpose,  these organizations continue to operate as separate entities, merely co-existing and divided by invisible boundaries within the same building."
+      },
+      {
+        "heading": "Objective",
+        "text": "We aim to identify ways to strengthen and transform the internal environment at the Espoo Cultural Centre and thereby create a employee culture characterized by cross-organizational collaboration, innovation, collective identity and belonging. "
+      },
+      {
+        "heading": "Process & Methodology",
+        "text": "First, we conducted a literature review and semi-structured interviews with single parents as well as service providers to understand the challenges of single parenthood in Helsinki. We then mapped the existing support ecosystem across public, private and third-sector services in Finland and benchmarked innovative approaches in other Nordic countries. Next, we held a co-design workshop with four parents to identify support needs and develop potential solutions, which we refined into three video prototypes for potential service design intervention. Finally, we conducted a prototype validation session with single parents to gather feedback and further develop the final service concept. "
+      },
+      {
+        "type": "image",
+        "image": "content/photos/Single-Parents/proccess.png"
+      },
+      {
+        "type": "details",
+        "summary": "Click here to learn more about the components designed for the game-based workshop:",
+        "text": "- **Card Game:** Situation and `wild´ cards representing everyday challenges and unexpected circumstances that players must navigate and respond to.\n- **Character Canvas:** Helps players create semi-fictional characters to maintain some distance from their own personal experiences.\n- **Lego and Play Elements:** Resources that enable players to visualize, build, and experiment,  either individually or collaboratively, with different solutions when exploring possible responses to situation cards.\n- **Reflection Booklet:** Provides guiding questions and prompts to reflect on individual experiences, collaborative dynamics, challenges and learnings throughout the game."
+      },
+      {
+        "type": "details",
+        "summary": "Click here to learn more about the three service concepts that we proposed:",
+        "text": "- **AI powered assistant:** An AI-supported platform that helps single parents find and access resources, manage service applications, and coordinate everyday tasks and schedules, with human support available behind the scenes.\n- **Connection Café:** Sunday communal kitchen space, where single parents can hang out and bring their kids. Coffee and baked goods are sold. Communal dinner is held in the evenings with the opportunity to prepare meals for the week ahead.\n- **Connection App:** Local matching app that matches single parents to others in the neighbourhood based on shared interests."
+      },
+      {
+        "type": "image",
+        "image": "content/photos/Single-Parents/ecosystem.png",
+        "caption": "Ecosystem Map of Care"
+      },
+      {
+        "heading": "Findings",
+        "text": "Our findings highlighted four interconnected dimensions that shape the everyday realities of single parents: financial wellbeing, work-life balance, social networks and emotional health. We found that many existing structures are designed around two-parent households, and thus leave single parents to navigate difficult trade-offs between work, childcare and personal time. Research reveals a lack of flexible and reliable social support systems, which hinder their ability to pursue self-care, emotional connection, and personal aspiration.\n\nWhile all participants expressed a desire for a “community of help” that they could rely on for both recurring and last-minute needs, a strong cultural emphasis on independence in Finland makes asking for or offering help difficult."
+      },
+      {
+        "type": "image",
+        "image": "content/photos/Single-Parents/persona.png"
+      },
     
       {
         "text": "[» Read our full project report here](https://johannasvea.github.io/pdf_display/01%20Co-Design%20for%20Sustainable%20Transition/Co-Design%20for%20Sustainable%20Transition-Report.pdf)"
@@ -275,7 +314,7 @@
         "text": "[» See our full Service Blueprint and Business Model Canva in Detail here](https://johannasvea.github.io/pdf_display/04%20Resilient%20Support%20for%20Systems%20for%20Single%20Parents/Resilient%20Support%20Systems%20for%20Single%20Parents%20-%20Service%20Blueprint%20&%20Sustainable%20Business%20Model%20Canvas.pdf)"
       },   
       {
-        "text":"The project received an honourable mention for its strong storytelling, grounded research, and global potential from the Service Design College. [» Watch our final project video on their website](https://servicedesignchallenge.com/winner-announcement-2025#section_awuso8ic0)"
+        "text":"The project received an honourable mention for its strong storytelling, grounded research, and global potential from the Service Design College. \n[» Watch our final project video on their website](https://servicedesignchallenge.com/winner-announcement-2025#section_awuso8ic0)"
         },
       {
         "text": "[» Read our full Report here](https://johannasvea.github.io/pdf_display/04%20Resilient%20Support%20for%20Systems%20for%20Single%20Parents/Resilient%20Support%20Systems%20for%20Single%20Parents%20-%20Reports.pdf)"
