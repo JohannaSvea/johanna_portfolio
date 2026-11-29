@@ -202,6 +202,18 @@
       {
         "heading": "Findings",
         "text": "Our findings highlight several challenges that hinder cross-organisational collaboration. Communication remains fragmented and largely concentrated at the management level, while the lack of shared spaces and community events reinforces organisational boundaries. Unclear ownership, missing protocols and a lack of established practices further prevent collaborative ideas from taking shape. While managers wish employees would take more initiative, employees often wait for direction, leaving individual and organisational contributions unclear. This calls for a shift in the role of management from permission-giving to initiative-enabling and shared governance.\n\nOur findings also reveal important starting points for change: across organisations, participants expressed remarkably similar aspirations for the future that can serve as a foundation for cultural transformation."
+      },
+      {
+        "heading": "Discussion & Contribution",
+        "text": "We propose the **Kultsa Co-Lab Program for  a new, experimental way of working** that centers around an employee-led practice of collaborative innovation in a hands-on and iterative manner.\n\nExpanding on the existing Kultsa Development Group, the program provides a framework for shaping future collaboration through shared principles, ownership, and experimentation. At its core, the Kultsa Co-Lab Program introduces three cross-organizational Labs, each focusing on a key area of the Cultural Centre’s development. These Labs bring together employees from different organizations to act as facilitators of change and to pilot new collaboration practices."
+      },  
+      {
+        "type": "details",
+        "summary": "Click here to learn more about the three cross-organizational Labs here:",
+        "text": "- **Operations & Infrastructure Lab:** X.\n- **People & Culture Lab:** X.\n- **Internal Partnerships & Capaties Lab:** X."
+      },
+      {
+        "text": "A six-step roadmap guides the program from kickoff to long-term rollout, ensuring that successful experiments are scaled while new ideas continue to emerge. Ultimately, the Kultsa Co-Lab Program provides both structure and a process for nurturing transformation, openness, and shared learning across the Cultural Centre."
       },    
       {
         "text": "[» Read our full project report here](https://johannasvea.github.io/pdf_display/01%20Co-Design%20for%20Sustainable%20Transition/Co-Design%20for%20Sustainable%20Transition-Report.pdf)"
@@ -282,7 +294,7 @@
       },
       {
         "heading": "Discussion & Contribution",
-        "text": "We narrowed down our final concept to a localized social connection platform, Knitt, which symbolizes the weaving together of a social fabric.\n\nKnitt helps single parents create “their own village” by matching them with other parents, community members and local services in their neighborhood. We realized that single parents need to be connected to the wider community for support to be sustainable and flexible. While Finnish culture values self-reliance, Knitt connects those who are eager to share the experiences of parenting. Matches are based on shared routines, close locations, and needs, whether that’s organizing a playdate, sharing school pickups, joining an event or just going for a walk. \nTrust is important, so Knitt verifies identity and parents can choose to connect with other parents at the same schools. To lower barriers for real-world interaction, a Knitt AI helps draft messages and suggests local activities. Knitt also opens ways for NGOs and local businesses to reach out to families more effectively."
+        "text": "We narrowed down our final concept to a **localized social connection platform, Knitt**, which symbolizes the weaving together of a social fabric.\n\nKnitt helps single parents create “their own village” by matching them with other parents, community members and local services in their neighborhood. We realized that single parents need to be connected to the wider community for support to be sustainable and flexible. While Finnish culture values self-reliance, Knitt connects those who are eager to share the experiences of parenting. Matches are based on shared routines, close locations, and needs, whether that’s organizing a playdate, sharing school pickups, joining an event or just going for a walk. \nTrust is important, so Knitt verifies identity and parents can choose to connect with other parents at the same schools. To lower barriers for real-world interaction, a Knitt AI helps draft messages and suggests local activities. Knitt also opens ways for NGOs and local businesses to reach out to families more effectively."
       },
       {
         "type": "image",
