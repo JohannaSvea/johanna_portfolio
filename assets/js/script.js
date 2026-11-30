@@ -85,6 +85,26 @@
         if (lines.every((l) => /^\s*[-•]\s+/.test(l))) {
           return `<ul>${lines.map((l) => `<li>${mdInline(l.replace(/^\s*[-•]\s+/, ''))}</li>`).join('')}</ul>`;
         }
+        if (lines.some((l) => /^\s*[-•]\s+/.test(l))) {
+          const listItems = [];
+          let current = null;
+
+          for (const line of lines) {
+            const dashMatch = line.match(/^\s*[-•]\s+(.+)$/);
+            if (dashMatch) {
+              current = dashMatch[1];
+              listItems.push({ text: current, continuations: [] });
+            } else if (current && line.trim()) {
+              listItems[listItems.length - 1].continuations.push(line.trim());
+            }
+          }
+
+          if (listItems.length) {
+            return `<ul>${listItems.map((item) =>
+              `<li>${mdInline(item.text)}${item.continuations.map((line) => `<br />${mdInline(line)}`).join('')}</li>`
+            ).join('')}</ul>`;
+          }
+        }
         return `<p>${mdInline(block)}</p>`;
       })
       .join('');

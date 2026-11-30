@@ -209,12 +209,25 @@
       },  
       {
         "type": "details",
-        "summary": "Click here to learn more about the three cross-organizational Labs here:",
+        "summary": "Click here to learn more about the three cross-organizational Labs:",
         "text": "- **Operations & Infrastructure Lab:** Focuses on strategic use of resources that support collaboration and clear information flows.\n- **People & Culture Lab:** Focuses on strengthening wellbeing, inclusion, safety, and community engagement.\n- **Internal Partnerships & Capaties Lab:** Focuses on competence development and strengthening ties across organizations."
       },
       {
-        "text": "A six-step roadmap guides the program from kickoff to long-term rollout, ensuring that successful experiments are scaled while new ideas continue to emerge. Ultimately, the Kultsa Co-Lab Program provides both structure and a process for nurturing transformation, openness, and shared learning across the Cultural Centre."
+        "type": "details",
+        "summary": "Click here to learn more about our developed success metrics:",
+        "text": "- **Belonging:** Employees feel connected to the Cultural Centre Community.\n→ Indicators: Pride in Kultsa, Cross-organizational engagement, Engagement in joint events and initiatives, How employees talk about their shared identity, Use of common spaces.\n- **Clarity:** Employees have clarity about protocols and key contacts.\n→ Indicators: Increased initiation of cross-organizational collaboration at various levels, Use of shared communication channels, Awareness of Kultsa-wide initiatives.\n- **Excitement:** Employees are eager to shape the Cultural Centre ecosystem.\n→ Indicators: Number of ideas shared, Engagement in experiments, Momentum to turn experiments into long-term change, Excitement in everyday conversations."
       },
+      {
+        "type": "image",
+        "image": "content/photos/Espoo/principles.png"
+      },
+      {
+        "text": "A six-step roadmap guides the program from kickoff to long-term rollout, ensuring that successful experiments are scaled while new ideas continue to emerge. Ultimately, the Kultsa Co-Lab Program provides both structure and a process for nurturing transformation, openness, and shared learning across the Cultural Centre."
+      }, 
+      {
+        "type": "image",
+        "image": "content/photos/Espoo/Roadmap.png"
+      },   
       {
         "type": "image",
         "image": "content/photos/Espoo/canvas.png",
