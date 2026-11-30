@@ -459,6 +459,18 @@
     "coordinates": [[37.5326, 127.024612], [60.170317442820895, 24.94106059744495]],
     "year": 2025,
     "image": "content/photos/projects/PO-Korea.png",
+    "images": [
+      { "image": "content/photos/AI-Seoul/1-sk-ws.png",
+      "caption": "Kick-Off and project scoping with our client Aseman Lapset NGO" },
+      { "image": "content/photos/AI-Seoul/2-seoul-flags.png",
+      "caption": "Fieldwork in Seoul" },
+      { "image": "content/photos/AI-Seoul/2-seoul-working.png",
+      "caption": "Coding of semi-structured interviews during fieldwork in Seoul" },
+      { "image": "content/photos/AI-Seoul/3-gala-poster.png",
+      "caption": "Preparing our booth - Poster of our demo" },
+      { "image": "content/photos/AI-Seoul/3-gala.png",
+      "caption": "Presenting our demo at our booth during the impact gala and engaging with visitors"}
+    ],
     "color": "#C6DCFF",
     "table": {
       "topic": "Research into potential of generative AI to support social workers and adults involved in conflict mediation, and to enhance the effectiveness of mediation processes",
