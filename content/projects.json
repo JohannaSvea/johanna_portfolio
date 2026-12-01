@@ -219,7 +219,7 @@
       },
       {
         "heading": "Discussion & Contribution",
-        "text": "We propose the **Kultsa Co-Lab Program for  a new, experimental way of working** that centers around an employee-led practice of collaborative innovation in a hands-on and iterative manner.\n\nExpanding on the existing Kultsa Development Group, the program provides a framework for shaping future collaboration through shared principles, ownership, and experimentation. At its core, the Kultsa Co-Lab Program introduces three cross-organizational Labs, each focusing on a key area of the Cultural Centre’s development. These Labs bring together employees from different organizations to act as facilitators of change and to pilot new collaboration practices."
+        "text": "We propose the **Kultsa Co-Lab Program, a framework for a new, experimental way of working** that centers around an employee-led practice of collaborative innovation in a hands-on and iterative manner.\n\nThe program is built on a set of guiding principles that define how change should be approached and experienced. They are embedded throughout the program and represent values derived from the interviews and workshops.\n\nAt its core, the Kultsa Co-Lab Program introduces three cross-organizational Labs, each focusing on a key area of the Cultural Centre’s development. These Labs bring together employees from different organizations to act as facilitators of change and to pilot new collaboration practices through experimentation. Thereby, the Kultsa Co-Lab program encourages small, testable actions that can be executed immediately, refined through experience, and scaled over time."
       },  
       {
         "type": "image",
@@ -227,8 +227,33 @@
       },
       {
         "type": "details",
+        "summary": "Click here to learn more about the guiding principles of the program:",
+        "text": "- **Pioneering:** We try out new things and set new standards.\n- **Safety:** We create a safe space to experiment, express and reflect.\n- **Transparency:** We regularly communicate progress and obstacles to keep our program in motion.\n- **Equality:** Every member brings equally important and valid perspectives.\n- **Openness:** We are excited to try new and creative approaches.\n- **Ownership:** We own the practices  individually and as a group."
+      },
+      {
+        "type": "details",
         "summary": "Click here to learn more about the three cross-organizational Labs:",
         "text": "- **Operations & Infrastructure Lab:** Focuses on strategic use of resources that support collaboration and clear information flows.\n- **People & Culture Lab:** Focuses on strengthening wellbeing, inclusion, safety, and community engagement.\n- **Internal Partnerships & Capaties Lab:** Focuses on competence development and strengthening ties across organizations."
+      },
+      {
+        "type": "image",
+        "image": "content/photos/Espoo/canvas.png",
+        "caption": "Co-Lab Canvas designed to support the kick-off of the Labs in terms of organizing themselves."
+      },
+      {
+        "text": "**A six-step roadmap** guides the program from kickoff to long-term rollout, ensuring that successful experiments are scaled while new ideas continue to emerge. Ultimately, the Kultsa Co-Lab Program provides both structure and a process for nurturing transformation, openness, and shared learning across the Cultural Centre."
+      }, 
+      {
+        "type": "image",
+        "image": "content/photos/Espoo/Roadmap.png"
+      },
+      {
+        "type": "details",
+        "summary": "Click here to learn more about the sepcific steps of the roadmap:",
+        "text": "- **Program Kickoff:** XX\n- **Lab Setup:** XX.\n- **Experimentation:** XX.\n- **Evaluation & Reflection:** XX.\n- **Handover:** XX.\n- **Rollout:** XX."
+      },
+      {
+        "text": "Further, we propose **three primary success metrics to evaluate the impact** of the Kultsa Co-Lab program within the Espoo Cultural Centre. Together they provide a view of both the atmosphere and the outcomes of the program to support monitoring and long-term organizational change."
       },
       {
         "type": "details",
@@ -236,21 +261,8 @@
         "text": "- **Belonging:** Employees feel connected to the Cultural Centre Community.\n→ Indicators: Pride in Kultsa, Cross-organizational engagement, Engagement in joint events and initiatives, How employees talk about their shared identity, Use of common spaces.\n- **Clarity:** Employees have clarity about protocols and key contacts.\n→ Indicators: Increased initiation of cross-organizational collaboration at various levels, Use of shared communication channels, Awareness of Kultsa-wide initiatives.\n- **Excitement:** Employees are eager to shape the Cultural Centre ecosystem.\n→ Indicators: Number of ideas shared, Engagement in experiments, Momentum to turn experiments into long-term change, Excitement in everyday conversations."
       },
       {
-        "type": "image",
-        "image": "content/photos/Espoo/principles.png"
-      },
-      {
-        "text": "A six-step roadmap guides the program from kickoff to long-term rollout, ensuring that successful experiments are scaled while new ideas continue to emerge. Ultimately, the Kultsa Co-Lab Program provides both structure and a process for nurturing transformation, openness, and shared learning across the Cultural Centre."
-      }, 
-      {
-        "type": "image",
-        "image": "content/photos/Espoo/Roadmap.png"
-      },   
-      {
-        "type": "image",
-        "image": "content/photos/Espoo/canvas.png",
-        "caption": "Co-Lab Canvas."
-      },    
+        "text": "To wrap up our process, we also created a **concept handbook** that serve as a living framework and summarizes all deliverables for the employees and management of Espoo Cultural Center."
+      },      
       {
         "text": "[» Read our full project report here](https://johannasvea.github.io/pdf_display/01%20Co-Design%20for%20Sustainable%20Transition/Co-Design%20for%20Sustainable%20Transition-Report.pdf)"
       }
