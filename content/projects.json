@@ -509,12 +509,22 @@
         "text": "Coming soon."
       },
       {
+        "type": "image",
+        "image": "content/photos/AI-Seoul/sk-map.png",
+        "caption": "Stakeholder Map - Focus on Primary"
+      },
+      {
         "heading": "Process & Methodology",
         "text": "Coming soon."
       },
       {
         "type": "image",
-        "image": "content/photos/Single-Parents/proccess.png"
+        "image": "content/photos/AI-Seoul/process.png"
+      },
+      {
+        "type": "image",
+        "image": "content/photos/AI-Seoul/reframing&positioing.png",
+        "caption": "Reframing and repositioning - While we first focused on Ai integration within mediation session itself (right), we shifted our focus towards the prepatory phase (left)"
       },
       {
         "text": "[» Test our prototype Mirra](https://johannasvea.github.io/pdf_display/02%20Building%20Bridges%20for%20Youth%20and%20Community/Building%20Bridges%20for%20Youth%20and%20Community%20-%20Mediation%20Prototype.html)"
