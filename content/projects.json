@@ -506,29 +506,40 @@
     "body": [
       {
         "heading": "Research Problem",
-        "text": "Coming soon."
+        "text": "Aseman Lapset is a Finnish national youth work organization that specializes in conflict mediation and resolution. In its work with families, schools and other institutions, the organization encounters complex conflicts rooted in deep-seated emotions, cultural misunderstandings, pre-existing mistrust, defensive attitudes and communication breakdowns. These dynamics make constructive dialogue challenging, even before formal mediation begins."
       },
       {
         "heading": "Objective",
-        "text": "Coming soon."
+        "text": "Our project explores whether and how generative AI technologies could be integrated into Aseman Lapset's mediation practices to support trust-building, empathy, and reflection between adults, particularly parents, teachers, and social workers, who are involved in resolving youth-related conflicts. Thereby, we aim to improve the effectiveness of conflict resolution processes."
       },
       {
         "type": "image",
         "image": "content/photos/AI-Seoul/sk-map.png",
-        "caption": "Stakeholder Map - Focus on Primary"
+        "caption": "Stakeholder Map"
       },
       {
         "heading": "Process & Methodology",
-        "text": "Coming soon."
+        "text": "We began with secondary research to understand the systemic, emotional, and cultural dimensions of youth conflict and adult mediation. This included exploring theories of conflict resolution, trust, emotional regulation, and intercultural communication, alongside benchmarking existing digital and AI-supported tools and examining the legal and ethical frameworks governing their use.\nWe complemented this with 11 expert interviews with social workers, mediation professionals, educators, psychology professionals, leadership experts, and AI developers across Finland and South Korea. Our design process continued through concept exploration, iterative prototyping, and user testing."
       },
       {
         "type": "image",
         "image": "content/photos/AI-Seoul/process.png"
       },
       {
+        "text": "**Reframing the Design Challenge**\n\nWhile we initially focused on mediation as isolated event, through the  preliminary findings of our research phase, we began to see it as a broader journey and realized  that the emotional dynamics preceding formal mediation play a significant role in shaping its outcomes. This shifted our focus towards supporting adults in preparing for difficult conversations, creating space for reflection, and approaching mediation with greater openness, emotional awareness and understanding. Thereby, human mediators stay at the centre of the process."
+      },
+      {
         "type": "image",
         "image": "content/photos/AI-Seoul/reframing&positioing.png",
-        "caption": "Reframing and repositioning - While we first focused on Ai integration within mediation session itself (right), we shifted our focus towards the prepatory phase (left)"
+        "caption": "Reframing - Initial focus on AI integration within mediation session itself (right), shifted focus towards the prepatory phase (left)"
+      },
+      {
+        "heading": "Findings",
+        "text": "Coming soon."
+      },
+      {
+        "heading": "Discussion & Contribution",
+        "text": "Coming soon."
       },
       {
         "text": "[» Test our prototype Mirra](https://johannasvea.github.io/pdf_display/02%20Building%20Bridges%20for%20Youth%20and%20Community/Building%20Bridges%20for%20Youth%20and%20Community%20-%20Mediation%20Prototype.html)"
