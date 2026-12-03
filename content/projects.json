@@ -519,11 +519,19 @@
       },
       {
         "heading": "Process & Methodology",
-        "text": "We began with secondary research to understand the systemic, emotional, and cultural dimensions of youth conflict and adult mediation. This included exploring theories of conflict resolution, trust, emotional regulation, and intercultural communication, alongside benchmarking existing digital and AI-supported tools and examining the legal and ethical frameworks governing their use.\nWe complemented this with 11 expert interviews with social workers, mediation professionals, educators, psychology professionals, leadership experts, and AI developers across Finland and South Korea. \n\nBuilding on these insights, we explored different design directions through concept development, iterative UI/UX prototyping, and user testing of both the participant and mediator interfaces as well as the AI assistant for our final tool."
+        "text": "We began with secondary research to understand the systemic, emotional, and cultural dimensions of youth conflict and adult mediation. This included exploring theories of conflict resolution, trust, emotional regulation, and intercultural communication, alongside benchmarking existing digital and AI-supported tools and examining the legal and ethical frameworks governing their use.\nWe complemented this with 11 expert interviews with social workers, mediation professionals, educators, psychology professionals, leadership experts, and AI developers across Finland and South Korea."
       },
       {
         "type": "image",
         "image": "content/photos/AI-Seoul/process.png"
+      },
+      {
+        "text": "Building on these insights, we explored different design directions through concept development, iterative UI/UX prototyping, and user testing of both the participant and mediator interfaces as well as the systems instruction for the interaction style of the AI assistant, which are grounded in psychological and behavioural communictaion frameworks."
+      },
+      {
+        "type": "image",
+        "image": "content/photos/AI-Seoul/before-after-testing.png",
+        "caption": "Iteration of our mediator-facing prototype - before (left) and after (right) user testing"
       },
       {
         "text": "**Reframing the Design Challenge**\n\nWhile we initially focused on mediation as isolated event, through the  preliminary findings of our research phase, we began to see it as a broader journey and realized  that the emotional dynamics preceding formal mediation play a significant role in shaping its outcomes. This shifted our focus towards supporting adults in preparing for difficult conversations, creating space for reflection, and approaching mediation with greater openness, emotional awareness and understanding. Thereby, human mediators stay at the centre of the process."
@@ -539,7 +547,12 @@
       },
       {
         "heading": "Discussion & Contribution",
-        "text": "We developed **Mirra, an AI-supported mediation tool** that guides adults through reflection of their experiences and generate summaries that aid mediators’ preparation and understanding of the case in advance Thereby, the project addresses a critical yet often overlooked aspect of school conflict, namely the emotional readiness of adults before entering mediation. Our final service concept consist of 2 complementary components. First a prototype of the participant-facing tool, including a customized AI assistant hosted through OpenAI. Second, a prototype of the mediator-facing tool, including an AI strategy assistant for follow-up interventions. "
+        "text": "We developed **Mirra, an AI-supported mediation tool** that guides adults through reflection of their experiences and generate summaries that aid mediators’ preparation and understanding of the case in advance Thereby, the project addresses a critical yet often overlooked aspect of school conflict, namely the emotional readiness of adults before entering mediation. \nOur final service concept consist of 2 complementary components. First a prototype of the participant-facing tool, including a customized AI assistant hosted through OpenAI. Second, a prototype of the mediator-facing tool, including an AI strategy assistant for follow-up interventions.\n\nThe concept was presented at the 2025 IDBM Impact Gala and received positive feedback from stakeholders."
+      },
+      {
+        "type": "image",
+        "image": "content/photos/AI-Seoul/2-components.png",
+        "caption": "Our two complementary components of Mirra - participant-facing (left) and mediator-facing (right)"
       },
       {
         "type": "details",
