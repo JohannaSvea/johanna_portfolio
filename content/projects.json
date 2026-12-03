@@ -535,14 +535,19 @@
       },
       {
         "heading": "Findings",
-        "text": "Our findings illustrate mediation as a complex, multi-step process that relies on trust, emotional awareness, and an understanding of different perspectives. Conflicts are deeply embedded in their social and cultural contexts, and thus require situation-specific approaches and a high degree of psychological safety as well as self-reflection.\n\nIn this context, we surfaced both the potential and limitations of AI for conflict mediation. While AI cannot replace the human relationships, it can provide a valuable space for emotional processing, perspective-taking, and preparation before entering the mediation process itself."
+        "text": "Our findings illustrate mediation as a complex, multi-step process that relies on trust, emotional awareness, and an understanding of different perspectives. Conflicts are deeply embedded in their social and cultural contexts, and thus require situation-specific approaches and a high degree of psychological safety as well as self-reflection.\n\nIn this context, we surfaced both the potential and limitations of AI for conflict mediation. While AI cannot replace the human relationships, it can be integrated as a supportive tools by providing a valuable space for emotional processing, perspective-taking, and preparation before entering the mediation process itself."
       },
       {
         "heading": "Discussion & Contribution",
-        "text": "Coming soon."
+        "text": "We developed **Mirra, an AI-supported mediation tool** that guides adults through reflection of their experiences and generate summaries that aid mediators’ preparation and understanding of the case in advance Thereby, the project addresses a critical yet often overlooked aspect of school conflict, namely the emotional readiness of adults before entering mediation. Our final service concept consist of 2 complementary components. First a prototype of the participant-facing tool, including a customized AI assistant hosted through OpenAI. Second, a prototype of the mediator-facing tool, including an AI strategy assistant for follow-up interventions. "
       },
       {
-        "text": "[» Test our prototype Mirra](https://johannasvea.github.io/pdf_display/02%20Building%20Bridges%20for%20Youth%20and%20Community/Building%20Bridges%20for%20Youth%20and%20Community%20-%20Mediation%20Prototype.html)"
+        "type": "details",
+        "summary": "Click here for a short user scenario:",
+        "text": "- A parent, invited to participate in school mediation, receives a link to Mirra in advance. After landing on a calming and clearly explained welcome page, they begin a guided conversation with the AI assistant. Trained in psychological reflection frameworks, the assistant helps users to process their emotions, articulate their experiences, and clarify personal goals for the mediation.\n- After the session, a personalized report is generated. It summarizes the parent’s key events,triggers, and hopes for the mediation. The parent reviews, edits and shares this report with the mediator. The parent can also access a dedicated dashboard designed to support mediation preparation.\n- On the other side, the mediator receives the report through their own interface. Reports from all participants involved in the conflict feed into a dynamic dashboard, which presents the case and an AI-assisted, editable analysis of the situation."
+      },
+      {
+        "text": "[» Test our prototype Mirra - Mediator Interface](https://johannasvea.github.io/pdf_display/02%20Building%20Bridges%20for%20Youth%20and%20Community/Building%20Bridges%20for%20Youth%20and%20Community%20-%20Mediation%20Prototype.html)"
       },
       {
         "text": "[» Read our full report here](https://johannasvea.github.io/pdf_display/02%20Building%20Bridges%20for%20Youth%20and%20Community/Building%20Bridges%20for%20Youth%20and%20Community%20-%20Report.pdf)"
