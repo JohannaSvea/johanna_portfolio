@@ -181,12 +181,13 @@
       "caption": "Metal block used for block printing. There are no longer any artisans in Bangalore making these blocks." },
       { "image": "content/photos/India/stanzer-weaving.png", 
       "caption": "Punching stencils used to create patterns for handloom-woven saris." },
-      { "image": "content/photos/India/home-weaving.png", "caption": "Processing Nettle into Fiber Workshop" },
-      { "image": "content/photos/India/factory-weaving.png", "caption": "Processing Nettle into Fiber Workshop" },
+      { "image": "content/photos/India/home-weaving.png", "caption": "A handloom weaving machine at a master weaver’s home, with pattern-making stencils in place." },
+      { "image": "content/photos/India/factory-weaving.png", "caption": "Digital pattern device used to transfer patterns in a handloom weaving factory." },
       { "image": "content/photos/India/dying.png", 
-      "caption": "Processing Nettle into Fiber Workshop" },
-      { "image": "content/photos/India/puppetry+painting-lamps.png", "caption": "Processing Nettle into Fiber Workshop" },
-      { "image": "content/photos/India/woodcraft.png", "caption": "Processing Nettle into Fiber Workshop" }
+      "caption": "Dyeing pots used to colour silk and other threads for sari production using chemical dyes." },
+      { "image": "content/photos/India/puppetry+painting-lamps.png", "caption": "Women painting lamps, an example of how skills and techniques traditionally used in leather puppetry are being adapted to create new products." },
+      { "image": "content/photos/India/woodcraft.png", 
+      "caption": "Woodworking artisans in Channapatna, a town known for its woodcraft tradition, shifted to produce wooden toys through more standardised processes." }
     ],
     "color": "#B8C792",
     "table": {
