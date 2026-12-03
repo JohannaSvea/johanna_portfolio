@@ -519,7 +519,7 @@
       },
       {
         "heading": "Process & Methodology",
-        "text": "We began with secondary research to understand the systemic, emotional, and cultural dimensions of youth conflict and adult mediation. This included exploring theories of conflict resolution, trust, emotional regulation, and intercultural communication, alongside benchmarking existing digital and AI-supported tools and examining the legal and ethical frameworks governing their use.\nWe complemented this with 11 expert interviews with social workers, mediation professionals, educators, psychology professionals, leadership experts, and AI developers across Finland and South Korea. Our design process continued through concept exploration, iterative prototyping, and user testing."
+        "text": "We began with secondary research to understand the systemic, emotional, and cultural dimensions of youth conflict and adult mediation. This included exploring theories of conflict resolution, trust, emotional regulation, and intercultural communication, alongside benchmarking existing digital and AI-supported tools and examining the legal and ethical frameworks governing their use.\nWe complemented this with 11 expert interviews with social workers, mediation professionals, educators, psychology professionals, leadership experts, and AI developers across Finland and South Korea. \n\nBuilding on these insights, we explored different design directions through concept development, iterative UI/UX prototyping, and user testing of both the participant and mediator interfaces as well as the AI assistant for our final tool."
       },
       {
         "type": "image",
@@ -535,7 +535,7 @@
       },
       {
         "heading": "Findings",
-        "text": "Coming soon."
+        "text": "Our findings illustrate mediation as a complex, multi-step process that relies on trust, emotional awareness, and an understanding of different perspectives. Conflicts are deeply embedded in their social and cultural contexts, and thus require situation-specific approaches and a high degree of psychological safety as well as self-reflection.\n\nIn this context, we surfaced both the potential and limitations of AI for conflict mediation. While AI cannot replace the human relationships, it can provide a valuable space for emotional processing, perspective-taking, and preparation before entering the mediation process itself."
       },
       {
         "heading": "Discussion & Contribution",
