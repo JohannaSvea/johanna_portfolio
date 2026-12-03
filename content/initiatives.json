@@ -176,6 +176,18 @@
     "coordinates": [11.1271, 78.6569],
     "year": 2026,
     "image": "content/photos/projects/PO-India.png",
+    "images": [
+      { "image": "content/photos/India/blockprinting.png", 
+      "caption": "Metal block used for block printing. There are no longer any artisans in Bangalore making these blocks." },
+      { "image": "content/photos/India/stanzer-weaving.png", 
+      "caption": "Punching stencils used to create patterns for handloom-woven saris." },
+      { "image": "content/photos/India/home-weaving.png", "caption": "Processing Nettle into Fiber Workshop" },
+      { "image": "content/photos/India/factory-weaving.png", "caption": "Processing Nettle into Fiber Workshop" },
+      { "image": "content/photos/India/dying.png", 
+      "caption": "Processing Nettle into Fiber Workshop" },
+      { "image": "content/photos/India/puppetry+painting-lamps.png", "caption": "Processing Nettle into Fiber Workshop" },
+      { "image": "content/photos/India/woodcraft.png", "caption": "Processing Nettle into Fiber Workshop" }
+    ],
     "color": "#B8C792",
     "table": {
       "topic": "Field research into the complexities, challenges of entrepreneurs, businesses and craftspeople operating in the handicraft sector under current market dynamics and cultural changes, as well as the potential for sustainable livelihoods and heritage preservation",
@@ -189,8 +201,30 @@
     "body": [
       {
         "heading": "Purpose",
-        "text": "This initiative examines the social and economic conditions needed to sustain craft-based knowledge, heritage, and local livelihoods in the face of modernisation and environmental change.\n\n**More information and photos coming soon.**"
+        "text": "Social innovation seems to be a buzzword these days. The goal of this project was to understand what it actually means in practice. Taking the handicraft sector in South India as a context, a sector undergoing significant transformation, I wanted to explore these current changes, their challenges and opportunities, and what they mean for the future of traditional crafts and the livelihoods connected to them."
+      },
+      {
+        "heading": "Process",
+        "text": "Through field research, including observations and semi-structured interviews, we engaged with different actors around Bangalore, South India, including craftspeople, entrepreneurs, studios and businesses, to explore different approaches to sustaining traditional craftsmanship. The research covered various crafts, ranging from block printing and weaving to leather puppetry and painting, woodcraft and bamboo."
+      },
+      {
+        "heading": "Outcome",
+        "text": "The research shifted my thinking in two ways. First, it challenged my initial understanding of craft preservation. Second, it made me question whether social innovation can actually address current systemic structural issues. Read my reflections:"
+      },
+      {
+        "type": "details",
+        "summary": "**What does it mean to preserve a craft? What are we preserving?**",
+        "text": "I realised that preserving traditional craftsmanship does not necessarily mean to keep the practices itself unchanged. In fact, craftsmanship constantly has to adapt to changing markets, consumer expectations or cultural shifts in order to survive. Thus, the preservation lies in the knowledge and the skills behind a practice, and the possibility for people to continue practising it.\n\nDuring the field research, I encountered different approaches to keeping crafts alive, ranging from changing patterns and integrating new materials to developing entirely new products based on traditional techniques. In this context, I found myself questioning the idea of authenticity and whether preservation sometimes becomes an expectation imposed by others rather than something that reflects the needs and aspirations of the craftspeople themselves. For example, some traditional craft communities transitioned to chemical dyes decades ago and do not necessarily want to return to natural dyes. While handmade crafts are often associated with sustainability and natural materials, natural dyes are season-dependent, time-consuming and costly, while also making it difficult to meet market expectations around colour variety and availability. This reveals a tension between the image of what traditional and sustainable craftsmanship should look like and the practical realities of sustaining it."
+      },
+      {
+        "type": "details",
+        "summary": "**Social innovation for whom? Does creating new opportunities also mean creating equality?**",
+        "text": "\n\nDuring the field research, I encountered many initiatives using entrepreneurship and new collaborations between craftspeople, designers and businesses to develop new business models, access new markets and create better livelihoods. Similarly, I came across initiatives focused on training women in traditional crafts, with the aim of creating employment opportunities, empowerment and greater gender equality.\n\nYet I also became more aware of the contradictions within these approaches. While craftspeople carry the knowledge, skills and labour behind the products, intermediaries and businesses often capture a disproportionately large share of the value. They are essential in connecting artisans to markets, taking financial risks and ensuring that crafts remain economically viable, but this also creates dependencies and unequal power relations. Further, particularly for women, caste barriers, household responsibilities and social expectations continue to govern participation.\n\nThus, I believe that the economic survival of craftsmanship within the context of social innovation alone does not translate into fair livelihoods. It made me question who actually benefits from sustaining these crafts."
+      },
+      {
+        "text": "Overall, what I found missing in the approaches to social innovation I encountered during my field research in South India was a deeper reflection on the conditions under which these crafts and livelihoods are sustained, and a willingness to question the existing economic, social and power structures, as well as the inequalities within which they continue to be embedded."
       }
+    
     ]
   },
   {

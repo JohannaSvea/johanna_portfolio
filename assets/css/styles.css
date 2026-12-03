@@ -1039,6 +1039,16 @@ a.card:focus-visible .card__arrow {
   list-style: none;
 }
 
+.article__details p {
+  margin-top: 10px;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.article__details p + p {
+  margin-top: 12px;
+}
+
 .job__org {
   display: block;
   
