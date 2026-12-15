@@ -190,6 +190,13 @@
   function renderGrids() {
     $$('[data-grid]').forEach((grid) => {
       const items = projects.filter((p) => p.category === grid.dataset.grid);
+      if (grid.dataset.grid === 'project') {
+        const espooIndex = items.findIndex((p) => p.slug === 'finland-espoo-culture');
+        const ubermorgenIndex = items.findIndex((p) => p.slug === 'germany-ubermorge');
+        if (espooIndex !== -1 && ubermorgenIndex !== -1) {
+          [items[espooIndex], items[ubermorgenIndex]] = [items[ubermorgenIndex], items[espooIndex]];
+        }
+      }
       grid.innerHTML = items.length
         ? items.map((p, i) => cardHTML(p, 'link', i)).join('')
         : '<p class="notice">Nothing here yet.</p>';
