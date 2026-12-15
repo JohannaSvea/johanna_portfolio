@@ -8,10 +8,10 @@
     "year": 2026,
     "image": "content/photos/projects/PO-Ghana.png",
     "images": [
-      { "image": "content/photos/Ghana/benchmark.png", "caption": "Benchmarking and service safari of the DROP app (left) and SIW app (right)" },
-      { "image": "content/photos/Ghana/game.png", "caption": "Card game materials developed for the participatory workshops with farmers in Ghana" },
-      { "image": "content/photos/Ghana/workshop1.png", "caption": "Participants engaging in warm-up activity during the workshop" },
-      { "image": "content/photos/Ghana/rainmaker.jpg", "caption": "Conducting the narrative interview with the rainmaker during the fieldwork" }
+      { "image": "content/photos/Ghana/benchmark.png", "caption": "Benchmarking and service safari of the DROP app (left) and SIW app (right)." },
+      { "image": "content/photos/Ghana/game.png", "caption": "Card game materials developed for the participatory workshops with farmers in Ghana." },
+      { "image": "content/photos/Ghana/workshop1.png", "caption": "Participants engaging in warm-up activity during the workshop." },
+      { "image": "content/photos/Ghana/rainmaker.jpg", "caption": "Conducting the narrative interview with the rainmaker during the fieldwork." }
     ],
     "color": "#5E719A",
     "table": {
@@ -83,19 +83,19 @@
     "image": "content/photos/projects/PO-Mexico.png",
     "images": [
       { "image": "content/photos/Mexico/community.png",
-      "caption": "Community El 20 de Noviembre in Mexico" },
+      "caption": "Community El 20 de Noviembre in Mexico." },
       { "image": "content/photos/Mexico/notes-interview.png",
-      "caption": "Taking notes while conducting semi-structured interviews with Mayan woman" },
+      "caption": "Taking notes while conducting semi-structured interviews with Mayan woman." },
       { "image": "content/photos/Mexico/observation.png",
-      "caption": "Observing traditional cooking practices - Cooking panuchos" },
+      "caption": "Observing traditional cooking practices - Cooking panuchos." },
       { "image": "content/photos/Mexico/solar-oven.png",
-      "caption": "Experimenting with the solar oven - Cooking tomatoes and habanero for salsa"},
+      "caption": "Experimenting with the solar oven - Cooking tomatoes and habanero for salsa."},
       { "image": "content/photos/Mexico/participatory-cooking.png",
-      "caption": "Engaging community members in the solar cooking process" },
+      "caption": "Engaging community members in the solar cooking process." },
       { "image": "content/photos/Mexico/tostatas.png",
-      "caption": "Solar oven made tostadas" },
+      "caption": "Tostadas made in the solar oven." },
       { "image": "content/photos/Mexico/ws-poster.png",
-      "caption": "Participatory workshop with the community" }
+      "caption": "Participatory workshop with the community." }
     ],
     "color": "#B8C792",
     "table": {
@@ -165,17 +165,17 @@
     "image": "content/photos/projects/PO-Espoo.png",
     "images": [
       { "image": "content/photos/Espoo/1_ECC.png",
-      "caption": "Doing observation at the Espoo City´s Cultural Center" },
+      "caption": "Doing observation at the Espoo City´s Cultural Center." },
       { "image": "content/photos/Espoo/2-shadow-theatre.png",
-      "caption": "Shadowing an employee from the Espoo Theatre" },
+      "caption": "Shadowing an employee from the Espoo Theatre." },
       { "image": "content/photos/Espoo/2-shadow-office.png",
-      "caption": "Shadowing an employee at the ticket office" },
+      "caption": "Shadowing an employee at the ticket office." },
       { "image": "content/photos/Espoo/4-interview-k.png",
-      "caption": "Conducting semi-structured interviews with generative tools - mapping exercise"},
+      "caption": "Conducting semi-structured interviews with generative tools - mapping exercise."},
       { "image": "content/photos/Espoo/4-interview-closeup.png",
-      "caption": "Close-up of the mapping excercise and visioning activity" },
+      "caption": "Close-up of the mapping excercise and visioning activity." },
       { "image": "content/photos/Espoo/3-workshop.png",
-      "caption": "Co-creation workshop - Participants engaging with our canva" }
+      "caption": "Co-creation workshop - Participants engaging with our canva." }
     ],
     "color": "#B8C792",
     "table": {
@@ -282,15 +282,15 @@
     "image": "content/photos/projects/PO-SingleParents.png",
     "images": [
       { "image": "content/photos/Single-Parents/mockup-lego-cards.png",
-      "caption": "Workshop Materials - Lego and Card Game" },
+      "caption": "Workshop Materials - Lego and Card Game." },
       { "image": "content/photos/Single-Parents/ws-material.png",
-      "caption": "Workshop Materials - Character Canvas, Game Probs and Reflection Booklet" },
+      "caption": "Workshop Materials - Character Canvas, Game Probs and Reflection Booklet." },
       { "image": "content/photos/Single-Parents/ws11.png",
-      "caption": "Facilitating the game-based workshop with single parents" },
+      "caption": "Facilitating the game-based workshop with single parents." },
       { "image": "content/photos/Single-Parents/Sketching.jpg",
-      "caption": "Sketching and ideating on our service solution after the workshop" },
+      "caption": "Sketching and ideating on our service solution after the workshop." },
       { "image": "content/photos/Single-Parents/filming.png",
-      "caption": "Filming our final service concept" }
+      "caption": "Filming our final service concept." }
     ],
     "color": "#98AEDE",
     "table": {
@@ -326,12 +326,12 @@
       {
         "type": "image",
         "image": "content/photos/Single-Parents/system-map.png",
-        "caption": "Systems Map of everyday challenges of single parents"
+        "caption": "Systems map of everyday challenges of single parents."
       },
       {
         "type": "image",
         "image": "content/photos/Single-Parents/ecosystem.png",
-        "caption": "Ecosystem Map of Care"
+        "caption": "Ecosystem Map of Care."
       },
       {
       "text": "Next, we held a co-design workshop with four parents to identify support needs and develop potential solutions, which we refined into three video prototypes for potential service design intervention. Finally, we conducted a prototype validation session with single parents to gather feedback and further develop the final service concept."
@@ -393,10 +393,10 @@
     "image": "content/photos/projects/PO-ÜBERmorgen.png",
      "images": [
       { "image": "content/photos/ÜBERmorgen/project-planning.png",
-      "caption": "Planning the project and game development process" },
-      { "image": "content/photos/ÜBERmorgen/prototyping.png", "caption": "Prototyping the first version of our game" },
-      { "image": "content/photos/ÜBERmorgen/game-testing2.png", "caption": "Gametesting the second version of our game" },
-      { "image": "content/photos/ÜBERmorgen/futurium-ws2.png", "caption": "Workshop at the Futurium Museum in Berlin" }
+      "caption": "Planning the project and game development process." },
+      { "image": "content/photos/ÜBERmorgen/prototyping.png", "caption": "Prototyping the first version of our game." },
+      { "image": "content/photos/ÜBERmorgen/game-testing2.png", "caption": "Gametesting the second version of our game." },
+      { "image": "content/photos/ÜBERmorgen/futurium-ws2.png", "caption": "Workshop at the Futurium Museum in Berlin." }
     ],
     "color": "#5E719A",
     "table": {
@@ -491,15 +491,15 @@
     "image": "content/photos/projects/PO-Korea.png",
     "images": [
       { "image": "content/photos/AI-Seoul/1-sk-ws.png",
-      "caption": "Kick-Off and project scoping with our client Aseman Lapset NGO" },
+      "caption": "Kick-Off and project scoping with our client Aseman Lapset NGO." },
       { "image": "content/photos/AI-Seoul/2-seoul-flags.png",
-      "caption": "Fieldwork in Seoul" },
+      "caption": "Fieldwork in Seoul." },
       { "image": "content/photos/AI-Seoul/2-seoul-working.png",
-      "caption": "Coding of semi-structured interviews during fieldwork in Seoul" },
+      "caption": "Coding of semi-structured interviews during fieldwork in Seoul." },
       { "image": "content/photos/AI-Seoul/3-gala-poster.png",
-      "caption": "Preparing our booth - Poster of our demo" },
+      "caption": "Preparing our booth - Poster of our demo." },
       { "image": "content/photos/AI-Seoul/3-gala.png",
-      "caption": "Presenting our demo at our booth during the impact gala and engaging with visitors"}
+      "caption": "Presenting our demo at our booth during the impact gala and engaging with visitors."}
     ],
     "color": "#C6DCFF",
     "table": {
@@ -525,7 +525,7 @@
       {
         "type": "image",
         "image": "content/photos/AI-Seoul/sk-map.png",
-        "caption": "Stakeholder Map"
+        "caption": "Stakeholder Map."
       },
       {
         "heading": "Process & Methodology",
@@ -541,7 +541,7 @@
       {
         "type": "image",
         "image": "content/photos/AI-Seoul/before-after-testing.png",
-        "caption": "Iteration of our mediator-facing prototype - before (left) and after (right) user testing"
+        "caption": "Iteration of our mediator-facing prototype - before (left) and after (right) user testing."
       },
       {
         "text": "**Reframing the Design Challenge**\n\nWhile we initially focused on mediation as isolated event, through the  preliminary findings of our research phase, we began to see it as a broader journey and realized  that the emotional dynamics preceding formal mediation play a significant role in shaping its outcomes. This shifted our focus towards supporting adults in preparing for difficult conversations, creating space for reflection, and approaching mediation with greater openness, emotional awareness and understanding. Thereby, human mediators stay at the centre of the process."
@@ -549,7 +549,7 @@
       {
         "type": "image",
         "image": "content/photos/AI-Seoul/reframing&positioing.png",
-        "caption": "Reframing - Initial focus on AI integration within mediation session itself (right), shifted focus towards the prepatory phase (left)"
+        "caption": "Reframing - Initial focus on AI integration within mediation session itself (right), shifted focus towards the prepatory phase (left)."
       },
       {
         "heading": "Findings",
@@ -562,7 +562,7 @@
       {
         "type": "image",
         "image": "content/photos/AI-Seoul/2-components.png",
-        "caption": "Our two complementary components of Mirra - participant-facing (left) and mediator-facing (right)"
+        "caption": "Our two complementary components of Mirra - participant-facing (left) and mediator-facing (right)."
       },
       {
         "type": "details",
