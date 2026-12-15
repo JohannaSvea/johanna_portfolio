@@ -1217,7 +1217,7 @@ body:has(.stack) {
 
 @media (min-width: 861px) {
   body:has(.stack) main {
-    padding-top: 24px;
+    padding-top: 0;
   }
 }
 
