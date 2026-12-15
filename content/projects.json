@@ -314,12 +314,27 @@
         "text": "Therefore, our research asked: How might we curate a community of support for single parents that allows them greater freedom to pursue personal aspirations, self-care, and emotional connections? Specifically, we aim to explore non-policy-based interventions, with a focus on network- and community-based solutions to support single parents."
       },
       {
-        "heading": "Process & Methodology",
-        "text": "First, we conducted a literature review and semi-structured interviews with single parents as well as service providers to understand the challenges of single parenthood in Helsinki. We then mapped the existing support ecosystem across public, private and third-sector services in Finland and benchmarked innovative approaches in other Nordic countries. Next, we held a co-design workshop with four parents to identify support needs and develop potential solutions, which we refined into three video prototypes for potential service design intervention. Finally, we conducted a prototype validation session with single parents to gather feedback and further develop the final service concept. "
+        "heading": "Process & Methodology"
       },
       {
         "type": "image",
         "image": "content/photos/Single-Parents/proccess.png"
+      },
+      {
+        "text": "First, we conducted a literature review and semi-structured interviews with single parents as well as service providers to understand the challenges of single parenthood in Helsinki. We then mapped the existing support ecosystem across public, private and third-sector services in Finland and benchmarked innovative approaches in other Nordic countries."
+      },
+      {
+        "type": "image",
+        "image": "content/photos/Single-Parents/system-map.png",
+        "caption": "Systems Map of everyday challenges of single parents"
+      },
+      {
+        "type": "image",
+        "image": "content/photos/Single-Parents/ecosystem.png",
+        "caption": "Ecosystem Map of Care"
+      },
+      {
+      "text": "Next, we held a co-design workshop with four parents to identify support needs and develop potential solutions, which we refined into three video prototypes for potential service design intervention. Finally, we conducted a prototype validation session with single parents to gather feedback and further develop the final service concept."
       },
       {
         "type": "details",
@@ -330,11 +345,6 @@
         "type": "details",
         "summary": "Click here to learn more about the three service concepts that we proposed:",
         "text": "- **AI powered assistant:** An AI-supported platform that helps single parents find and access resources, manage service applications, and coordinate everyday tasks and schedules, with human support available behind the scenes.\n- **Connection Café:** Sunday communal kitchen space, where single parents can hang out and bring their kids. Coffee and baked goods are sold. Communal dinner is held in the evenings with the opportunity to prepare meals for the week ahead.\n- **Connection App:** Local matching app that matches single parents to others in the neighbourhood based on shared interests."
-      },
-      {
-        "type": "image",
-        "image": "content/photos/Single-Parents/ecosystem.png",
-        "caption": "Ecosystem Map of Care"
       },
       {
         "heading": "Findings",
