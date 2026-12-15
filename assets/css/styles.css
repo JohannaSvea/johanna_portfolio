@@ -1215,6 +1215,12 @@ body:has(.stack) {
   overflow-x: clip;
 }
 
+@media (min-width: 861px) {
+  body:has(.stack) main {
+    padding-top: 24px;
+  }
+}
+
 .stack {
   --gutter: max(var(--margin-x), calc((var(--vw, 100vw) - 1440px) / 2 + var(--margin-x)));
 }
